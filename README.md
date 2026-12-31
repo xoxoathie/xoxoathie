@@ -1,16 +1,16 @@
-## Hi there 👋
+# Athalyah Israel Merriman
 
-<!--
-**xoxoathie/xoxoathie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI training & model evaluation specialist · Python developer · Author
 
-Here are some ideas to get you started:
+I've worked in AI data and model evaluation since 2012 — training, rating, and evaluating model outputs across platforms including Handshake AI, Mercor, micro1, Alignerr, and TELUS. I recently completed Harvard's CS50 Programming with Python and I'm building my public code portfolio here.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+- **AI training & evaluation** — rubric-based model evaluation, response rating, data annotation and quality review
+- **Python** — CS50P graduate; scripting, file I/O, APIs, regex, unit testing
+- **Writing** — published author; Bachelor of Metaphysics (B.M.)
+
+## Currently
+- Looking for remote AI training / model evaluation roles
+- Building Python projects in public
+
+📍 Hoschton, GA · [LinkedIn](https://www.linkedin.com/in/athalyah-merriman-8a2780449)
