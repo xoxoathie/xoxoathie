@@ -1,4 +1,4 @@
-# Athalyah Israel Merriman
+# Athalyah Israel-Merriman
 
 AI training & model evaluation specialist · Python developer · Author
 
